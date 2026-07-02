@@ -1,0 +1,23 @@
+@import "@fontsource/vazirmatn/400.css";
+@import "@fontsource/vazirmatn/600.css";
+@import "@fontsource/vazirmatn/700.css";
+@import "@fontsource/vazirmatn/800.css";
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  direction: rtl;
+  background: linear-gradient(135deg, #0a1628 0%, #0f2347 50%, #0a1628 100%);
+  min-height: 100vh;
+  color: #e8d5a3;
+}
+
+#root {
+  min-height: 100vh;
+}
